@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Bootcamp — онлайн-курс по JavaScript</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">JS Bootcamp</div>
+
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav__link">Курс</a>
+        <a href="#for-whom" class="nav__link">Для кого</a>
+        <a href="#program" class="nav__link">Программа</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#contact" class="nav__link">Записаться</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Онлайн-курс по фронтенду</p>
+        <h1 class="hero__title">Научись писать JavaScript-код за 2 месяца</h1>
+        <p class="hero__subtitle">
+          Практический курс с задачами и мини-проектами. Плавно от основ к созданию
+          интерактивных интерфейсов.
+        </p>
+        <ul class="hero__bullets">
+          <li>2 занятия в неделю</li>
+          <li>Домашние задания с разбором</li>
+          <li>Чат поддержки с ментором</li>
+        </ul>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Записаться на курс</a>
+          <span class="hero__note">Старт потока: 15 марта</span>
+        </div>
+      </div>
+
+      <div class="hero__side">
+        <div class="hero__tag hero__tag--green">Основы JS</div>
+        <div class="hero__tag hero__tag--blue">DOM & события</div>
+        <div class="hero__tag hero__tag--purple">Проекты</div>
+        <div class="hero__code">
+          <pre><code>// пример простого кода
+const button = document.querySelector('.btn');
+
+button.addEventListener('click', () => {
+  console.log('Курс по JS — поехали!');
+});</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Для кого курс -->
+  <section class="section" id="for-whom">
+    <div class="container">
+      <h2 class="section__title">Кому подойдёт курс</h2>
+      <div class="grid-3">
+        <article class="tile">
+          <h3>Новичкам в веб-разработке</h3>
+          <p>
+            Разберём базу: переменные, условия, функции, массивы и работу с браузером.
+            Без лишней теории.
+          </p>
+        </article>
+        <article class="tile">
+          <h3>Верстальщикам</h3>
+          <p>
+            Если уже умеете HTML/CSS, на курсе вы добавите интерактив, модальные окна,
+            слайдеры и работу с формами.
+          </p>
+        </article>
+        <article class="tile">
+          <h3>Тем, кто хочет сменить сферу</h3>
+          <p>
+            Поймёте, как устроен фронтенд, получите основу для дальнейшего изучения React,
+            Vue или других фреймворков.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Программа -->
+  <section class="section section--gray" id="program">
+    <div class="container">
+      <h2 class="section__title">Программа курса</h2>
+      <p class="section__subtitle">
+        8 модулей — от нуля до написания небольших проектов.
+      </p>
+
+      <div class="modules">
+        <article class="module">
+          <div class="module__week">1 неделя</div>
+          <h3 class="module__title">Основы JavaScript</h3>
+          <p>Переменные, типы данных, операторы, строки и числа.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">2 неделя</div>
+          <h3 class="module__title">Условия и циклы</h3>
+          <p>if/else, switch, циклы for/while, практика на задачах.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">3 неделя</div>
+          <h3 class="module__title">Функции и массивы</h3>
+          <p>Объявление функций, колбэки, работа с массивами.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">4 неделя</div>
+          <h3 class="module__title">Объекты и методы</h3>
+          <p>Создание объектов, перебор свойств, практические примеры.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">5 неделя</div>
+          <h3 class="module__title">DOM-дерево</h3>
+          <p>Поиск элементов, изменение содержимого, классы и атрибуты.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">6 неделя</div>
+          <h3 class="module__title">События и формы</h3>
+          <p>Клики, сабмиты, валидация форм, всплытие событий.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">7 неделя</div>
+          <h3 class="module__title">Мини-проекты</h3>
+          <p>Туду-лист, модальное окно, галерея, простой слайдер.</p>
+        </article>
+        <article class="module">
+          <div class="module__week">8 неделя</div>
+          <h3 class="module__title">Финальный проект</h3>
+          <p>Собираем небольшой интерактивный лендинг с нуля.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section__title">Отзывы студентов</h2>
+      <div class="reviews">
+        <article class="review">
+          <p class="review__text">
+            «До курса умел только верстать. Сейчас делаю сайты с модальными окнами,
+            формами и простыми скриптами. Всё объясняется простым языком.»
+          </p>
+          <p class="review__author">— Илья, верстальщик</p>
+        </article>
+        <article class="review">
+          <p class="review__text">
+            «Очень помогли домашки и разбор ошибок. Появилась уверенность, что могу
+            сам разобраться в документации и писать код.»
+          </p>
+          <p class="review__author">— Алина, студентка</p>
+        </article>
+        <article class="review">
+          <p class="review__text">
+            «Нравится, что много практики и мини-проектов. После курса продолжил изучать React —
+            база по JS уже была.»
+          </p>
+          <p class="review__author">— Никита, начинающий фронтендер</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--gray" id="faq">
+    <div class="container">
+      <h2 class="section__title">Ответы на вопросы</h2>
+
+      <div class="accordion" id="faq-accordion">
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Нужен ли опыт в программировании?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            Нет. Достаточно базового понимания того, как работает браузер и что такое HTML/CSS.
+            Всё по JavaScript разбираем с нуля.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Сколько времени нужно уделять курсу?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            В среднем 6–8 часов в неделю: занятия, просмотр материалов и выполнение заданий.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Будут ли записи занятий?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            Да, вы сможете пересматривать уроки и возвращаться к ним в любое удобное время.
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <button class="accordion__header">
+            Поможете ли вы с проверкой домашних заданий?
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            Да, каждое домашнее задание проверяется, вы получаете комментарии и подсказки.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты / Запись -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section__title">Оставить заявку на курс</h2>
+      <p class="section__subtitle">
+        Напишите немного о себе — и получите письмо с подробной программой и условиями.
+      </p>
+
+      <div class="contact">
+        <form class="contact__form" id="contact-form">
+          <label class="contact__field">
+            Имя
+            <input type="text" name="name" placeholder="Как к вам обращаться?" required>
+          </label>
+          <label class="contact__field">
+            Email
+            <input type="email" name="email" placeholder="name@mail.ru" required>
+          </label>
+          <label class="contact__field">
+            Ваш уровень
+            <select name="level">
+              <option value="beginner">Совсем новичок</option>
+              <option value="html-css">Умею верстать (HTML/CSS)</option>
+              <option value="other">Другое</option>
+            </select>
+          </label>
+          <label class="contact__field">
+            Коротко о целях
+            <textarea name="goal" rows="3" placeholder="Зачем вам JavaScript?"></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary">Отправить заявку</button>
+          <p class="contact__note">
+            Форма демонстрационная. В реальном проекте здесь можно настроить отправку на почту или в Telegram-бота.
+          </p>
+        </form>
+
+        <div class="contact__info">
+          <h3>Контакты</h3>
+          <p>Формат: онлайн, занятия в Zoom/Discord.</p>
+          <p>Telegram: <strong>@yournickname</strong></p>
+          <p>Email: <strong>you@mail.com</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© JS Bootcamp, 2025</span>
+      <a href="#hero" class="footer__link">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
